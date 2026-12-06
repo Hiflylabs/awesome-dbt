@@ -133,6 +133,7 @@ Editor extensions and local web UIs for working on dbt projects.
 
 Linters, formatters and checks that keep a project consistent.
 
+- [dbt Health Check](https://huggingface.co/spaces/hecogo/dbt-health-check) - Runs in your browser on a dbt manifest.json and returns a prioritized fix list for docs, tests and naming, without uploading your project.
 - [dbt-doctor](https://github.com/northgraindata/dbt-doctor) - CLI health check and linter for dbt projects (SQL, YAML, Jinja): 190+ custom rules, optional SQLFluff, 0–100 score, GitHub Actions CI, and coding-agent skills.
 - [dbtective](https://github.com/feliblo/dbtective) - Rust-powered linter that checks dbt projects and their metadata against best practices.
 - [dbt-bouncer](https://github.com/godatadriven/dbt-bouncer) - Configure and enforce conventions for your dbt project.
