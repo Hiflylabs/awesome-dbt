@@ -194,6 +194,7 @@ MCP servers, agent skills and harnesses that let coding agents and assistants wo
 
 LLM-powered analysts, assistants and generators built on dbt projects.
 
+- [nao](https://github.com/getnao/nao) - Open-source (Apache 2.0) analytics agent that business users query in a web chat or Slack. Uses your dbt repo and MetricFlow semantic models as context to write SQL or semantic queries on your warehouse, self-hosted or on nao Cloud.
 - [Dot](https://www.getdot.ai/integrations/dbt) - AI data analyst for Slack, Microsoft Teams and the web. Syncs your dbt project (model and column docs, SQL, lineage) to write more accurate SQL, and exports its dashboards back to dbt as exposures.
 - [Ragstar](https://github.com/pragunbhutani/dbt-llm-agent) - AI data analyst that builds a knowledge base from your dbt models and docs and answers questions in a web app or Slack (formerly dbt-llm-tools).
 - [turboYAML](https://github.com/fredbrowne/turboYAML) - An AI-powered CLI tool for converting dbt SQL files to YAML using OpenAI.
