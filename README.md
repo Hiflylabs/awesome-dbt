@@ -342,6 +342,7 @@ Masking, tagging and anonymizing sensitive data.
 
 Metrics, semantic layers and BI tools that build on dbt models.
 
+- [dbt Charts](https://dbtcharts.com/) - Open source dashboards as code from dbt Labs: each dashboard is one YAML file of SQL, charts and layout, versioned in Git beside your dbt models.
 - [Cube](https://cube.dev/blog/introducing-dbt-integration) - Semantic layer that turns every dbt model into a governed cube with dimensions, measures, joins and descriptions. Re-syncs from CI or on every push by parsing your project, without touching the warehouse.
 - [MetricFlow](https://github.com/dbt-labs/metricflow) - Define metrics in code and generate the SQL to compute them. Powers the dbt Semantic Layer and replaces the deprecated dbt_metrics package.
 - [dbt_semantic_view](https://hub.getdbt.com/Snowflake-Labs/dbt_semantic_view/) - Materialize Snowflake Semantic Views with dbt and reference them from downstream models.
