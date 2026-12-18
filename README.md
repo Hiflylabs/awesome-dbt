@@ -194,6 +194,7 @@ MCP servers, agent skills and harnesses that let coding agents and assistants wo
 
 LLM-powered analysts, assistants and generators built on dbt projects.
 
+- [Drex for dbt](https://github.com/nace-ai/dbt-drex) - Macros that tag, classify and score rows with an LLM inside dbt models, returning a probability per label from Nace's Drex API. The same model file runs on Snowflake, BigQuery, Databricks, Postgres, ClickHouse and DuckDB.
 - [Dot](https://www.getdot.ai/integrations/dbt) - AI data analyst for Slack, Microsoft Teams and the web. Syncs your dbt project (model and column docs, SQL, lineage) to write more accurate SQL, and exports its dashboards back to dbt as exposures.
 - [Ragstar](https://github.com/pragunbhutani/dbt-llm-agent) - AI data analyst that builds a knowledge base from your dbt models and docs and answers questions in a web app or Slack (formerly dbt-llm-tools).
 - [turboYAML](https://github.com/fredbrowne/turboYAML) - An AI-powered CLI tool for converting dbt SQL files to YAML using OpenAI.
