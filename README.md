@@ -436,7 +436,8 @@ General-purpose dbt packages. Packages for a specific topic are listed in that t
 
 Connect dbt to more platforms.
 
-- [dbt-fabricspark](https://github.com/microsoft/dbt-fabricspark) - A code package from Microsoft for enabling dbt to work with Synapse Spark in Microsoft Fabric.
+- [dbt-duckdb](https://github.com/duckdb/dbt-duckdb) - The DuckDB adapter plugin for dbt.
+- [ dbt-fabricspark](https://github.com/microsoft/dbt-fabricspark) - A code package from Microsoft for enabling dbt to work with Synapse Spark in Microsoft Fabric.
 - [dbt-fabricsparknb](https://insight-services-apac.github.io/APAC-Capability-DAI-DbtFabricSparkNb/) - Generates Fabric Spark notebooks from dbt, by Insight; a fork of Microsoft's dbt-fabricspark.
 - [dbt-timescaledb](https://github.com/sdebruyn/dbt-timescaledb) - The TimescaleDB adapter plugin for dbt.
 - [dbt-fabric](https://github.com/microsoft/dbt-fabric) - A dbt adapter for working with Microsoft Fabric Data Warehouses.
