@@ -386,6 +386,8 @@ Repository layout, multi-project setups and dbt Mesh.
 
 Run metadata, warehouse cost and query performance.
 
+- [dbtRunCheck](https://dbtdag.dkvv.click) - Browser-local analyzer for dbt Core manifest.json and run_results.json artifacts that traces DAG critical paths, flags untested core models, and compares two runs for PR diffs.
+
 - [dbt-cost-optimization](https://github.com/dbt-labs/dbt-cost-optimization) - Package by dbt Labs that analyzes warehouse compute, storage and query patterns and recommends clustering, materialization and warehouse sizing changes. GA on Snowflake, beta on Databricks, BigQuery and Redshift.
 - [dbt-hodor](https://github.com/alaturqua/dbt-hodor) - Reuses unchanged models and rebuilds only when their code or upstream data changed, cutting run time and warehouse cost. A free, self-hosted alternative to dbt State.
 - [dbt-query-tags](https://github.com/get-select/dbt-query-tags) - Automatically tag dbt-issued queries with informative metadata, on multiple warehouses (successor of dbt-snowflake-query-tags).
