@@ -244,6 +244,7 @@ Monitoring, anomaly detection and alerting on the data your models build.
 ## CI/CD
 
 Ship changes safely: slim CI, data diffs, deployment patterns and pull request workflows.
+- [QueryTroll](https://github.com/redpeak-software/querytroll-action) - Estimates Snowflake and BigQuery monthly cost impact of dbt pull request changes from local manifest and table-stats files, with no warehouse credentials or live SQL execution. Flags dropped incremental filters, missing partition filters and cross joins in GitHub Actions before merge.
 - [dbt-lineage](https://github.com/sipemu/dbt-lineage-viewer) - Comments on every pull request with the downstream models, columns and dashboards a change breaks, plus a `dbt run -s` selector for the minimal rebuild. Parses the project directly, so CI needs no warehouse, `dbt compile` or Python; also ships as a CLI, TUI, VS Code extension and MCP server.
 - [speedrunner](https://github.com/anthonyGosme/speedrunner) - Makes every dbt command start faster by keeping dbt preloaded in a background daemon and forking it per call, with no configuration. Measured: `dbt ls` 3.9 s to 1.2 s, `dbt --help` 2.7 s to 30 ms, same output as plain dbt.
 - [reladiff](https://github.com/erezsh/reladiff) - Diff large datasets within or across databases. Maintained continuation of Datafold's data-diff, which is archived.
