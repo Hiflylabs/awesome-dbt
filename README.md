@@ -160,7 +160,6 @@ Scaffold projects and generate models, sources and YAML.
 
 Smaller helpers for day-to-day dbt work.
 
-- [backfill](https://github.com/shyamsivakumar/backfill) - Terminal footer that pays you while dbt runs - one sponsored line on the bottom row during long commands (dbt Core and dbt Cloud CLI), 50% ad revenue share. Open-source Go CLI; never reads your code, queries, or output.
 - [dbt-ibis](https://github.com/binste/dbt-ibis) - Write your dbt models using [Ibis](https://ibis-project.org/), the portable Python dataframe library.
 - [fst: flow state tool](https://github.com/sungchun12/fst) - A tool to help you stay in flow state while developing dbt models.
 - [dbt-feature-flags](https://github.com/z3z1ma/dbt-feature-flags) - Feature Flags in dbt models.
@@ -238,7 +237,6 @@ Monitoring, anomaly detection and alerting on the data your models build.
 - [BigQuery Stale data detection](https://eponkratova.medium.com/stale-data-detection-with-dbt-and-bigquery-dataset-metadata-662196cf9370) - Stale data detection with dbt and BigQuery dataset metadata.
 - [Elementary](https://github.com/elementary-data/elementary) - Data observability for dbt: anomaly detection as dbt tests, plus a report of test results and run history.
 - [Metaplane](https://www.metaplane.dev/) - Data observability platform on top of your dbt and BI stack.
-- [Soda](https://docs.soda.io/soda-documentation/soda-v3/integrate-soda/integrate-dbt) - Integration of Soda's data observability platform and dbt.
 - [re_data](https://github.com/re-data/re-data) - A dbt package for monitoring metrics and detecting anomalies.
 
 ## CI/CD
