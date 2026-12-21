@@ -179,6 +179,7 @@ Generative AI for dbt: giving agents access to your project, and LLM-powered too
 
 MCP servers, agent skills and harnesses that let coding agents and assistants work with dbt.
 
+- [Kovallent](https://github.com/kovallent/kovallent) - Lets a coding agent audit dbt SQL models through its local MCP server, kov mcp, which checks them for infrastructure pinned to one environment, such as hardcoded three-part relations, USE WAREHOUSE, USE DATABASE and object-store paths, while no tool lets the agent declare a check passed. kov mcp is not a sandbox, so the check that counts is the one that runs in CI on every pull request.
 - [Loom](https://github.com/ClickHouse/loom) - MCP code index for dbt models, macros and references between them.
 - [schemagate](https://github.com/ashishsinha1602/schemagate) - Imports dbt semantic models (`semantic_manifest.json`) so an MCP server or LangChain retriever gives the LLM only the tables a question needs: about 91% fewer schema tokens on text-to-SQL, 74.34 EX on BIRD's hidden test set.
 - [dbprint](https://github.com/jakubro/dbprint) - Snapshots each warehouse table's DDL, joins and column values (value lists, null shares, ranges) into files committed to your repo, which coding agents read through an MCP server or a skill instead of querying the warehouse. Reads column lineage from a compiled dbt manifest, so a note on a source column reaches the model columns built from it.
