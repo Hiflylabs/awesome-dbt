@@ -334,6 +334,7 @@ Documentation sites, ERDs and data catalogs built from dbt metadata.
 
 Masking, tagging and anonymizing sensitive data.
 
+- [pseudogate](https://github.com/zichengalexzhao/pseudogate) - Gateway between an AI agent and Postgres, BigQuery or DuckDB that returns personal columns as stable tokens; `pseudogate flow` reads the dbt manifest and fails when a column marked `pii` in dbt meta reaches an AI-facing model unmasked.
 - [dbt-snow-mask](https://github.com/entechlog/dbt-snow-mask) - A dbt package for Snowflake Dynamic Data Masking.
 - [dbt-privacy](https://github.com/pvcy/dbt-privacy) - Macros to make it easier to protect your customers' data.
 - [dbt-tags](https://github.com/infinitelambda/dbt-tags) - Tag-based masking policies management in Snowflake.
