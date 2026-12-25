@@ -447,6 +447,7 @@ Connect dbt to more platforms.
 
 Complete projects to learn from, most of them runnable out of the box.
 
+- [CivicLedger](https://github.com/nazeeh111/civicledger) - Traces U.S. federal contract actions to source records through a reproducible DuckDB and dbt warehouse.
 - [dbt-snowflake-template](https://github.com/collinrlenon/dbt-snowflake-template) - Production-ready template deploying dbt project to Snowflake using GH Actions.
 - Data Build Tool (dbt) Pizza Shop Demo - A series of posts that illustrate data modeling and Airflow integration, targeting multiple data warehouses.
   - [Part 1 Modelling on PostgreSQL](https://jaehyeon.me/blog/2024-01-18-dbt-pizza-shop-1/)
