@@ -120,6 +120,7 @@ Tools for writing, checking and generating dbt code.
 
 Editor extensions and local web UIs for working on dbt projects.
 
+- [dbt Studio](https://plugins.jetbrains.com/plugin/37929-dbt-studio) - Offline JetBrains IDE plugin for dbt Core and Fusion projects (bridging DataGrip's open DBE-19795 request) with interactive lineage, manifest state-impact diffs, and a Slim-CI command builder (freemium).
 - [Lunapad](https://lunapad.dev/) - Open-source notebook for running, exploring, and debugging dbt projects with interactive data analysis.
 - [dbt-ui](https://github.com/data-diving/dbt-ui) - A modern web-based user interface for dbt-core projects.
 - [dbt-Workbench](https://github.com/rezer-bleede/dbt-Workbench) - An open UI for dbt providing model browsing, lineage visualization, run orchestration, documentation, environment management — without vendor lock-in. Designed for local, on‑prem, and air‑gapped deployments.
